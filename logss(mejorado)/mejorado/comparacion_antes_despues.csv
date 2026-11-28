@@ -1,0 +1,13 @@
+,Antes,Después,Cambio
+Precisión (%),75.0,100.0,25.0
+Ruta correcta (%),83.3,100.0,16.7
+Herramienta correcta (%),91.7,100.0,8.3
+Tasa de errores (%),0.0,0.0,0.0
+Consistencia de ruta (%),93.3,100.0,6.7
+Consistencia de herramientas (%),73.3,100.0,26.7
+Casos estables (%),60.0,100.0,40.0
+Latencia p50 (s),15.1,9.5,-5.6
+Latencia p95 (s),81.8,32.6,-49.2
+Latencia media ruta plan (s),65.6,31.7,-33.9
+Llamadas al LLM por consulta,6.5,2.2,-4.3
+Tokens por consulta,5443.3,2417.6,-3025.7
