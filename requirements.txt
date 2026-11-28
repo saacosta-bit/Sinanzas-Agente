@@ -3,3 +3,6 @@ langgraph
 faiss-cpu
 langchain-community
 langchain-text-splitters
+pandas
+plotly
+psutil
